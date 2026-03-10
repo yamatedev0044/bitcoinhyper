@@ -289,7 +289,7 @@
                     let e = null;
                     if (!(e = document.getElementById("intro"))) {
                       window.location =
-                        "https://app.uniswap.org/swap?outputCurrency=0xcomingsoon";
+                        "https://app.uniswap.org/swap?outputCurrency=0xf34e632cD8C856225c2a7447709Dc37040100014";
                       return;
                     }
                     e.scrollIntoView({ behavior: "smooth" });

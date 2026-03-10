@@ -302,7 +302,7 @@
                           }),
                           (0, i.jsx)("a", {
                             onClick: y,
-                            href: "https://app.uniswap.org/swap?outputCurrency=0xcomingsoon",
+                            href: "https://app.uniswap.org/swap?outputCurrency=0xf34e632cD8C856225c2a7447709Dc37040100014",
                             className: "buynowbtn",
                             target: "_blank",
                             children: "Buy Now",
@@ -358,7 +358,7 @@
                     }),
                     (0, i.jsx)("a", {
                       onClick: y,
-                      href: "https://app.uniswap.org/swap?outputCurrency=0xcomingsoon",
+                      href: "https://app.uniswap.org/swap?outputCurrency=0xf34e632cD8C856225c2a7447709Dc37040100014",
                       target: "_blank",
                       className: "buynowbtn",
                       children: "Buy Now",
