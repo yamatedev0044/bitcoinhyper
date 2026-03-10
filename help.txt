@@ -1,0 +1,25 @@
+Bitcoin Hyper
+HYPER
+
+
+
+Bitcoin Hyper finally unlocks fast and cheap Bitcoin transactions.
+
+Bitcoin Hyper. Building Bitcoin's Future.
+
+
+
+Designing settlement for a Bitcoin rollup differs from Ethereum because Bitcoin lacks generalized smart contracts. Rollups must anchor their state using methods like commitments, state roots, and proof systems.
+
+The focus is on verifiability—ensuring every state change can be reproduced from the Bitcoin chain without trusting intermediaries.
+
+Efficiency and security must be balanced. Frequent anchoring raises costs; infrequent anchoring weakens trust. Current research points to periodic commitments with fraud detection in between.
+
+Settlement underpins trust. Anchoring to Bitcoin ensures Hyper inherits Bitcoin’s neutrality and immutability. The execution layer can be fast, but settlement must stay uncompromising.
+
+
+
+At the core of Hyper is the Solana Virtual Machine (SVM). Our research has focused on how its transaction model, account structure, and parallelism map to Bitcoin’s settlement guarantees.
+The SVM is designed for high throughput. Transactions can be processed in parallel as long as they don’t touch the same accounts. This execution model makes Hyper uniquely suited for scaling dApps that need speed.
+We’ve been validating instruction flow, runtime behavior, and state commitments. Early theoretical models show that the SVM provides better performance than EVM-style environments, while still allowing strong settlement anchoring to Bitcoin.
+By embedding the SVM inside a rollup, we give developers access to the same runtime they know from Solana, but with Bitcoin’s security as the base layer. This combination is rare, and powerful.
